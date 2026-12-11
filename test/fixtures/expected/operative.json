@@ -1,0 +1,228 @@
+{
+  "plan": {
+    "name": "Test Operative",
+    "level": 4,
+    "xp": 50,
+    "heroPoints": null,
+    "hpCurrent": null,
+    "focusCurrent": null,
+    "credits": 1962,
+    "upb": 0,
+    "ancestry": "android",
+    "heritage": "artificial-scion-android",
+    "background": "starfinder-trapsmith",
+    "class": "operative",
+    "choices": {
+      "operatives-specialization": {
+        "specialization": "sniper"
+      },
+      "sniper": {
+        "feat": "experienced-smuggler"
+      },
+      "ancestral-paragon": {
+        "ancestralParagon": "internal-compartment"
+      },
+      "terrain-stalker": {
+        "terrainStalker": "rubble"
+      }
+    },
+    "boosts": {
+      "ancestry": [
+        "str"
+      ],
+      "background": [
+        "dex",
+        "int"
+      ],
+      "levels": {
+        "1": [
+          "str",
+          "dex",
+          "int",
+          "wis"
+        ]
+      }
+    },
+    "skillSteps": {
+      "athletics": 1,
+      "crafting": 1,
+      "piloting": 1,
+      "society": 1,
+      "acrobatics": 1,
+      "occultism": 1,
+      "computers": 2
+    },
+    "loreSteps": {},
+    "feats": [
+      {
+        "slug": "nanite-surge",
+        "group": "ancestry",
+        "level": 1
+      },
+      {
+        "slug": "experienced-smuggler",
+        "group": null,
+        "level": null
+      },
+      {
+        "slug": "peek",
+        "group": "class",
+        "level": 2
+      },
+      {
+        "slug": "automatic-knowledge",
+        "group": "skill",
+        "level": 2
+      },
+      {
+        "slug": "ancestral-paragon",
+        "group": "general",
+        "level": 3
+      },
+      {
+        "slug": "internal-compartment",
+        "group": null,
+        "level": null
+      },
+      {
+        "slug": "terrain-stalker",
+        "group": "skill",
+        "level": 3
+      },
+      {
+        "slug": "hampering-shot",
+        "group": "class",
+        "level": 4
+      }
+    ],
+    "openSlots": [
+      {
+        "group": "class",
+        "level": 1
+      },
+      {
+        "group": "skill",
+        "level": 4
+      }
+    ],
+    "spellcasting": {},
+    "spells": [],
+    "items": [
+      {
+        "slug": "assassin-rifle",
+        "quantity": 1,
+        "equipped": true,
+        "held": "both",
+        "grade": "advanced"
+      },
+      {
+        "slug": "second-skin",
+        "quantity": 1,
+        "equipped": true,
+        "held": null,
+        "grade": "tactical"
+      },
+      {
+        "slug": "basic-environmental-protection",
+        "quantity": 1,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "climbing-kit-commercial",
+        "quantity": 1,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "projectile-ammo",
+        "quantity": 4,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "rotating-pistol",
+        "quantity": 1,
+        "equipped": false,
+        "held": null,
+        "grade": "advanced"
+      },
+      {
+        "slug": "arc-pistol",
+        "quantity": 1,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "knife",
+        "quantity": 1,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      }
+    ]
+  },
+  "complete": false,
+  "openQuestions": [
+    {
+      "id": "feats.class.1",
+      "question": "The class feat slot of level 1 is empty on the sheet. Which feat goes in it? Unanswered, it stays open for the player to choose in Foundry.",
+      "optional": true,
+      "options": [
+        "elusive-target",
+        "instinctive-aim",
+        "keep-them-in-your-sights",
+        "mobile-aim",
+        "scope-sight",
+        "tactical-advance",
+        "weakening-shot"
+      ]
+    },
+    {
+      "id": "feats.skill.4",
+      "question": "The skill feat slot of level 4 is empty on the sheet. Which feat goes in it? Unanswered, it stays open for the player to choose in Foundry.",
+      "optional": true,
+      "filter": "a skill feat of level 4 or lower: 125 fit; demiplane-lookup with slot {\"group\":\"skill\",\"level\":4} lists them (query narrows them down)"
+    },
+    {
+      "id": "choices.sniper.bonusFeat",
+      "question": "Sniper asks \"bonusFeat\", which the sheet does not answer",
+      "options": [
+        "keep-them-in-your-sights",
+        "scope-sight"
+      ]
+    }
+  ],
+  "assumptions": [
+    "computers 2: trained by Artificial Scion Android, plus 1 increase(s) on the sheet",
+    "Basic Environmental Protection: Demiplane's Android grants it, the Foundry ancestry does not; listed as an item",
+    "Basic Environmental Protection is an upgrade the sheet does not install in an item; carried, not installed",
+    "Internal Compartment: which options fit depends on the character (ancestry, traits), which cannot all be checked before the build; if the pick does not fit, Foundry asks",
+    "the class feat slot at level 1 is left open for the player to choose",
+    "the skill feat slot at level 4 is left open for the player to choose"
+  ],
+  "unmapped": [],
+  "warnings": [],
+  "offlineCheck": {
+    "ok": false,
+    "problems": [
+      "Sniper (granted by Operative's Specialization) asks \"bonusFeat\" and the plan does not answer it (choices.sniper.bonusFeat; one of: keep-them-in-your-sights, scope-sight)"
+    ],
+    "needsManualChoice": [
+      {
+        "item": "Sniper",
+        "slug": "sniper",
+        "flag": "bonusFeat",
+        "options": [
+          "keep-them-in-your-sights",
+          "scope-sight"
+        ]
+      }
+    ]
+  },
+  "freeArchetype": false
+}

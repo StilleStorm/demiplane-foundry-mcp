@@ -1,0 +1,81 @@
+name: Weekly
+
+# Early warning, not a gate: the bridge moved, sf2e released, or Demiplane changed its page.
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bridge-drift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Bridge PR branch head vs the pinned commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          REPO=$(node -p "require('./VENDOR.json').bridge.repo")
+          BRANCH=$(node -p "require('./VENDOR.json').bridge.branch")
+          HEAD=$(gh api "repos/$REPO/commits/$BRANCH" --jq .sha)
+          npx tsx scripts/check-bridge-sync.ts --ref "$HEAD"
+      - name: Upstream master vs the pinned commit (once the PR is merged)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          UPSTREAM=$(node -p "require('./VENDOR.json').bridge.upstream")
+          BRANCH=$(node -p "require('./VENDOR.json').bridge.upstreamBranch")
+          FILE=$(node -p "require('./VENDOR.json').bridge.files[0].path")
+          HEAD=$(gh api "repos/$UPSTREAM/commits/$BRANCH" --jq .sha)
+          if gh api "repos/$UPSTREAM/contents/$FILE?ref=$HEAD" --silent 2>/dev/null; then
+            npx tsx scripts/check-bridge-sync.ts --repo "$UPSTREAM" --ref "$HEAD"
+          else
+            echo "PR not merged yet: $FILE is not on $UPSTREAM $BRANCH"
+          fi
+
+  sf2e-release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Latest sf2e system version vs the pinned one
+        run: |
+          PINNED=$(node -p "require('./data/sf2e-source.json').version")
+          MANIFEST=$(node -p "require('./data/sf2e-source.json').manifest")
+          LATEST=$(curl -fsSL "$MANIFEST" | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>console.log(JSON.parse(s).version))")
+          echo "pinned $PINNED, latest $LATEST"
+          if [ "$PINNED" != "$LATEST" ]; then
+            echo "::warning::sf2e $LATEST is out (the index is built from $PINNED)"
+            exit 1
+          fi
+
+  canary:
+    # Reads a public test sheet, if the repository has one configured
+    # (Settings > Variables: DEMIPLANE_CANARY_URL, a sheet its owner shared for this).
+    if: ${{ vars.DEMIPLANE_CANARY_URL != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci && npm run build
+      - name: One read of the canary sheet
+        env:
+          URL: ${{ vars.DEMIPLANE_CANARY_URL }}
+        run: |
+          set +e
+          node dist/src/index.js read "$URL" > canary.json
+          code=$?
+          set -e
+          # 0: complete, 2: open questions; anything else is a failure to read.
+          if [ "$code" != 0 ] && [ "$code" != 2 ]; then exit 1; fi
+          node -e "const r=require('./canary.json');console.log({complete:r.complete,questions:r.openQuestions.length,unmapped:r.unmapped.length,warnings:r.warnings.length})"

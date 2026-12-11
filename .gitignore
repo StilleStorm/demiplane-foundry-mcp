@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+*.log
+.env
+.env.*
+# Raw Demiplane captures hold real players' data. They live outside the repository
+# (../demiplane-research/captures); these patterns keep a stray copy from being committed.
+captures/
+*.raw.json
+*.record.json
+*.page.html
+# Local output of the tools.
+out/

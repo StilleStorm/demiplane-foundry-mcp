@@ -1,0 +1,8 @@
+dist/
+node_modules/
+package-lock.json
+# Vendored verbatim from the bridge: never reformat.
+src/vendor/
+# Generated.
+data/sf2e-index.json.gz
+test/fixtures/

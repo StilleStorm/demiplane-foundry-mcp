@@ -1,0 +1,90 @@
+{
+  "bridge": {
+    "repo": "StilleStorm/foundry-vtt-mcp",
+    "upstream": "adambdooley/foundry-vtt-mcp",
+    "pullRequest": "https://github.com/adambdooley/foundry-vtt-mcp/pull/141",
+    "branch": "feat/sf2e-character-builder-pr",
+    "upstreamBranch": "master",
+    "ref": "67bcda8656090a0218b1ccc1cadd64f00436ed34",
+    "files": [
+      {
+        "path": "packages/foundry-module/src/sf2e-character-builder.ts",
+        "mode": "verbatim",
+        "to": "src/vendor/bridge/sf2e-character-builder.ts",
+        "sha256": "4a5d234918b7ba192746a81c9982ef28bd86444894a03c08951e8a69fecf5f7f",
+        "note": "Run offline over src/sf2e/offline-check.ts (prepare() only)."
+      },
+      {
+        "path": "packages/mcp-server/src/tools/sf2e/build-character.ts",
+        "mode": "extract",
+        "to": "src/vendor/bridge/plan-schema.ts",
+        "start": "/** Compendium slug",
+        "after": "export const sf2eBuildPlanSchema",
+        "end": "  .strict();",
+        "sha256": "f5176e79b56f7628481f1d241d1d5aae97d4f0c3454edfba70afdfdc4a0dda7e",
+        "note": "The plan schema (sf2eBuildPlanSchema) and the field types it uses.",
+        "extractSha256": "d3c6072ba65dff188c0b0f50fbd62b70c2bb469306a27f4be6b80459a478638a"
+      },
+      {
+        "path": "packages/mcp-server/src/tools/sf2e/export-character.ts",
+        "mode": "watch",
+        "sha256": "4835bc0ea27c26c5de8b07eb1a1bd724854d3ad784e2e5f05b1e4ce027f14d7d",
+        "note": "planFile() and isSf2ePlanFile() are adapted in src/files/safe-write.ts; on drift, compare them."
+      },
+      {
+        "path": "packages/foundry-module/src/fixtures/README.md",
+        "mode": "verbatim",
+        "to": "src/vendor/bridge/fixtures/README.md",
+        "sha256": "be99783ef796ff204ca16d2b936c4ddfbca02cf1238ce43c8831203eb491acf0"
+      },
+      {
+        "path": "packages/foundry-module/src/fixtures/sf2e-plan-envoy.json",
+        "mode": "verbatim",
+        "to": "src/vendor/bridge/fixtures/sf2e-plan-envoy.json",
+        "sha256": "da49b7e4d5269354c64c1a58742265393c2b3d0e62e6c2127e84cd7ec4ccc422"
+      },
+      {
+        "path": "packages/foundry-module/src/fixtures/sf2e-plan-mechanic.json",
+        "mode": "verbatim",
+        "to": "src/vendor/bridge/fixtures/sf2e-plan-mechanic.json",
+        "sha256": "eb80b1053b2660396dad76b5a86be54687e94253e83ddb0164067b38515826c1"
+      },
+      {
+        "path": "packages/foundry-module/src/fixtures/sf2e-plan-mystic.json",
+        "mode": "verbatim",
+        "to": "src/vendor/bridge/fixtures/sf2e-plan-mystic.json",
+        "sha256": "55a06878a717d01482ff0035bbec388289a859fb7972242c420d4f91027b92b9"
+      },
+      {
+        "path": "packages/foundry-module/src/fixtures/sf2e-plan-operative.json",
+        "mode": "verbatim",
+        "to": "src/vendor/bridge/fixtures/sf2e-plan-operative.json",
+        "sha256": "22cacd4bdd597c9184968196b70fe930b4113904a4ae3377c633c4c51dd7da7e"
+      },
+      {
+        "path": "packages/foundry-module/src/fixtures/sf2e-plan-solarian.json",
+        "mode": "verbatim",
+        "to": "src/vendor/bridge/fixtures/sf2e-plan-solarian.json",
+        "sha256": "93a5ea04b78553ba7fe41f756ca456ad94887202a302aea0cf25fcc5f7f22aaf"
+      },
+      {
+        "path": "packages/foundry-module/src/fixtures/sf2e-plan-soldier.json",
+        "mode": "verbatim",
+        "to": "src/vendor/bridge/fixtures/sf2e-plan-soldier.json",
+        "sha256": "34b412cae5548c887fa66838829cd7ad5f6dc5c5f0a3a17099a5bc88d9424032"
+      },
+      {
+        "path": "packages/foundry-module/src/fixtures/sf2e-plan-technomancer.json",
+        "mode": "verbatim",
+        "to": "src/vendor/bridge/fixtures/sf2e-plan-technomancer.json",
+        "sha256": "f9d858062c4ca4959a483e0679c2c0e1d83029624ac8f8e5d50240dee627cc5c"
+      },
+      {
+        "path": "packages/foundry-module/src/fixtures/sf2e-plan-witchwarper.json",
+        "mode": "verbatim",
+        "to": "src/vendor/bridge/fixtures/sf2e-plan-witchwarper.json",
+        "sha256": "0507540263e6e1c6345481e80c9dc480e530732569e111222c36b3f44708890d"
+      }
+    ]
+  }
+}

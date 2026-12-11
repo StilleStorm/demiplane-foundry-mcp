@@ -1,0 +1,333 @@
+{
+  "plan": {
+    "name": "Test Envoy",
+    "level": 4,
+    "xp": 50,
+    "heroPoints": 1,
+    "hpCurrent": 32,
+    "focusCurrent": null,
+    "credits": 7211,
+    "upb": 0,
+    "ancestry": "pahtra",
+    "heritage": "meyels-chosen-pahtra",
+    "background": "timelost",
+    "class": "envoy",
+    "choices": {
+      "leadership-style": {
+        "style": "from-the-front"
+      },
+      "predatory": {
+        "predatory": "claw"
+      },
+      "envoy": {
+        "skill": "diplomacy"
+      }
+    },
+    "boosts": {
+      "ancestry": [],
+      "background": [
+        "cha",
+        "dex"
+      ],
+      "levels": {
+        "1": [
+          "cha",
+          "int",
+          "str",
+          "dex"
+        ]
+      },
+      "alternateAncestry": true
+    },
+    "skillSteps": {
+      "diplomacy": 2,
+      "deception": 1,
+      "intimidation": 1,
+      "crafting": 1,
+      "arcana": 1,
+      "stealth": 1,
+      "piloting": 2,
+      "occultism": 1,
+      "computers": 1,
+      "religion": 1,
+      "thievery": 1
+    },
+    "loreSteps": {
+      "Pahtra Lore": 2
+    },
+    "feats": [
+      {
+        "slug": "pahtra-lore",
+        "group": null,
+        "level": 1
+      },
+      {
+        "slug": "go-to-ground",
+        "group": "class",
+        "level": 1
+      },
+      {
+        "slug": "change-of-plans",
+        "group": "class",
+        "level": 2
+      },
+      {
+        "slug": "glad-hand",
+        "group": "skill",
+        "level": 2
+      },
+      {
+        "slug": "prescient-planner",
+        "group": "general",
+        "level": 3
+      },
+      {
+        "slug": "unmistakable-lore",
+        "group": null,
+        "level": 3
+      },
+      {
+        "slug": "bargain-hunter",
+        "group": null,
+        "level": null
+      },
+      {
+        "slug": "long-whiskered",
+        "group": null,
+        "level": 3
+      },
+      {
+        "slug": "feign-death",
+        "group": "skill",
+        "level": 4
+      },
+      {
+        "slug": "search-high-and-low",
+        "group": "class",
+        "level": 4
+      }
+    ],
+    "openSlots": [
+      {
+        "group": "ancestry",
+        "level": 1
+      }
+    ],
+    "spellcasting": {},
+    "spells": [],
+    "items": [
+      {
+        "slug": "pulse-gauntlet",
+        "quantity": 1,
+        "equipped": true,
+        "held": "primary",
+        "grade": "advanced",
+        "upgrades": [
+          "ghost-killer"
+        ]
+      },
+      {
+        "slug": "pulse-gauntlet",
+        "quantity": 1,
+        "equipped": false,
+        "held": null,
+        "grade": "advanced"
+      },
+      {
+        "slug": "battery-commercial",
+        "quantity": 1,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "chem-tank-commercial",
+        "quantity": 1,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "zero-pistol",
+        "quantity": 1,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "laser-pistol",
+        "quantity": 1,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "electromag-grenade-tactical",
+        "quantity": 3,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "medpatch-commercial",
+        "quantity": 4,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "medpatch-tactical",
+        "quantity": 2,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "hypopen-tactical",
+        "quantity": 1,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "battery-tactical",
+        "quantity": 3,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "dueling-sword",
+        "quantity": 1,
+        "equipped": true,
+        "held": "primary",
+        "grade": "advanced"
+      },
+      {
+        "slug": "seeker-rifle",
+        "quantity": 1,
+        "equipped": false,
+        "held": null,
+        "grade": "advanced",
+        "upgrades": [
+          "snipers-scope-tactical"
+        ]
+      },
+      {
+        "slug": "incendiary-grenade-tactical",
+        "quantity": 2,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "uniclamp",
+        "quantity": 1,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "force-field-tactical",
+        "quantity": 1,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "filtered-rebreather-tactical",
+        "quantity": 1,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      },
+      {
+        "slug": "shotalashu-armor",
+        "quantity": 1,
+        "equipped": true,
+        "held": null,
+        "grade": "tactical",
+        "upgrades": [
+          "force-field-tactical",
+          "load-lifter-tactical"
+        ]
+      },
+      {
+        "slug": "battery-advanced",
+        "quantity": 2,
+        "equipped": false,
+        "held": null,
+        "grade": null
+      }
+    ],
+    "customItems": [
+      {
+        "name": "Placeholder item 1",
+        "type": "equipment",
+        "quantity": 1
+      }
+    ]
+  },
+  "complete": false,
+  "openQuestions": [
+    {
+      "id": "boosts.ancestry",
+      "question": "The sheet holds 3 alternate ancestry boosts (in this order: cha, str, int) where 2 are allowed, probably a left-over of an earlier choice. Which 2?",
+      "options": [
+        "cha",
+        "str",
+        "int"
+      ],
+      "choose": 2
+    },
+    {
+      "id": "feats.ancestry.1",
+      "question": "The sheet puts 2 feats (competitive-spirit, predatory) in the ancestry feat slot of level 1. Which one is in the slot?",
+      "options": [
+        "competitive-spirit",
+        "predatory"
+      ]
+    },
+    {
+      "id": "feats.ancestry.1.others",
+      "question": "And the other feat(s) of that ancestry slot of level 1: keep them as bonus feats, or drop them?",
+      "options": [
+        "bonus",
+        "drop"
+      ]
+    }
+  ],
+  "assumptions": [
+    "Pahtra Lore: an ancestry paragon feat on Demiplane (level 1), listed as a bonus feat",
+    "Unmistakable Lore: the feat Adaptive Talent gives at level 3, listed as a bonus feat",
+    "Long Whiskered: an ancestry paragon feat on Demiplane (level 3), listed as a bonus feat",
+    "Pahtra Lore 2: pahtra-lore grants Additional Lore (trained, expert at 3, master at 7, legendary at 15)",
+    "thievery 1: no training on the sheet and no fixed source trains it, so its first increase makes it trained",
+    "Uniclamp is an upgrade the sheet does not install in an item; carried, not installed",
+    "Force Field (Tactical) is an upgrade the sheet does not install in an item; carried, not installed",
+    "Filtered Rebreather (Tactical) is an upgrade the sheet does not install in an item; carried, not installed",
+    "1 homebrew item(s) from the free-text equipment, one per line or per part of a bracketed list (Foundry creates them as plain equipment)",
+    "the ancestry feat slot at level 1 is left open for the player to choose",
+    "choices.predatory.predatory was not used: no item in the build asks that question"
+  ],
+  "unmapped": [],
+  "warnings": [
+    "Pulse Gauntlet is held in the off hand on the sheet; the plan can only say primary (held in one hand)",
+    "A grade (armor-improvement-tactical) on the sheet belongs to no item; left out",
+    "Not in the plan: 1 renamed background Lore(s): Foundry keeps the background's own Lore",
+    "Not in the plan: 5 item(s) renamed on the sheet: the plan uses the compendium names",
+    "Not in the plan: 9 manual weapon override(s) (attack proficiency or attribute): Foundry computes these",
+    "Not in the plan: 3 manual armor/item override(s) (Bulk, check penalty, Strength, proficiency): Foundry computes these",
+    "Not in the plan: 1 upgrade slot override(s)",
+    "Not in the plan: 1 language list typed on the sheet: languages are not part of a plan",
+    "11 other sheet value(s) (notes, appearance, sheet layout) are not read"
+  ],
+  "offlineCheck": {
+    "ok": false,
+    "problems": [
+      "boosts.alternateAncestry needs exactly two different attributes in boosts.ancestry"
+    ],
+    "needsManualChoice": []
+  },
+  "freeArchetype": false
+}

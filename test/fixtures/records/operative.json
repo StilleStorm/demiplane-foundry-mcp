@@ -1,0 +1,846 @@
+{
+  "id": "0",
+  "uuid": "00000000-0000-4000-8000-000000000072",
+  "data": {
+    "engines": [
+      {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "args": {
+          "id": null
+        },
+        "name": "core/character.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterBuilder",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000002"
+      },
+      {
+        "id": "custom_character_name",
+        "args": {
+          "id": null
+        },
+        "name": "character_name",
+        "type": "CustomDemiplaneEngine",
+        "value": "Test Operative",
+        "saveType": "CharacterBuilder",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000003"
+      },
+      {
+        "id": "custom_character_hand_primary_equipped-id",
+        "args": {
+          "id": null
+        },
+        "name": "character_hand_primary_equipped-id",
+        "type": "CustomDemiplaneEngine",
+        "value": "na",
+        "saveType": "CharacterSheet",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000004"
+      },
+      {
+        "id": "custom_character_hand_offhand_equipped-id",
+        "args": {
+          "id": null
+        },
+        "name": "character_hand_offhand_equipped-id",
+        "type": "CustomDemiplaneEngine",
+        "value": "na",
+        "saveType": "CharacterSheet",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000005"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000006",
+        "args": {
+          "id": null,
+          "slug": "assassin-rifle"
+        },
+        "name": "tabula/item/assassin-rifle.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000007"
+      },
+      {
+        "id": "custom_character_currency_credits",
+        "args": {
+          "id": null
+        },
+        "name": "character_currency_credits",
+        "type": "CustomDemiplaneEngine",
+        "value": 1962,
+        "saveType": "CharacterSheet",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000008"
+      },
+      {
+        "id": "custom_character_hand_both_equipped-id",
+        "args": {
+          "id": null,
+          "parentEngine": "00000000-0000-4000-8000-000000000007"
+        },
+        "name": "character_hand_both_equipped-id",
+        "type": "CustomDemiplaneEngine",
+        "value": "00000000-0000-4000-8000-000000000007",
+        "saveType": "CharacterSheet",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000009"
+      },
+      {
+        "id": "00000000-0000-4000-8000-00000000000a",
+        "args": {
+          "id": null,
+          "slug": "second-skin"
+        },
+        "name": "tabula/item/second-skin.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000000b"
+      },
+      {
+        "id": "custom_00000000-0000-4000-8000-00000000000b-is-equipped",
+        "args": {
+          "id": null,
+          "parentEngine": "00000000-0000-4000-8000-00000000000b"
+        },
+        "name": "00000000-0000-4000-8000-00000000000b-is-equipped",
+        "type": "CustomDemiplaneEngine",
+        "value": 1,
+        "saveType": "CharacterSheet",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000000c"
+      },
+      {
+        "id": "custom_character_avatar",
+        "args": {
+          "id": null
+        },
+        "name": "character_avatar",
+        "type": "CustomDemiplaneEngine",
+        "value": "https://demiplane-prod-app-avatar.s3.us-west-2.amazonaws.com/00000000-0000-4000-8000-000000000000.png",
+        "saveType": "CharacterSheet",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000000d"
+      },
+      {
+        "id": "custom_ancestry-boost-option",
+        "args": {
+          "id": null
+        },
+        "name": "ancestry-boost-option",
+        "type": "CustomDemiplaneEngine",
+        "value": "default",
+        "saveType": "CharacterSheet",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000000e"
+      },
+      {
+        "id": "00000000-0000-4000-8000-00000000000f",
+        "args": {
+          "id": null,
+          "tableID": "ancestry",
+          "builderSection": "ancestry",
+          "addEngineStatus": {
+            "00000000-0000-4000-8000-000000000010_basic-environmental-protection-00000000-0000-4000-8000-000000000011": true
+          }
+        },
+        "name": "tabula/ancestry/android-sf.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000010"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000012",
+        "args": {
+          "id": null,
+          "sourceData": {
+            "slug": "android-sf",
+            "category": "ancestry",
+            "engineID": "00000000-0000-4000-8000-000000000010",
+            "name": "Android"
+          },
+          "parentEngine": "00000000-0000-4000-8000-000000000010",
+          "startsEquipped": true
+        },
+        "name": "tabula/item/basic-environmental-protection.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000010_basic-environmental-protection-00000000-0000-4000-8000-000000000011"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000013",
+        "args": {
+          "id": "00000000-0000-4000-8000-000000000014",
+          "name": "Artificial Scion Android",
+          "slug": "artificial-scion-android",
+          "sourceRow": "ancestry-heritage",
+          "parentEngine": "00000000-0000-4000-8000-000000000010",
+          "builderSection": "ancestry"
+        },
+        "name": "tabula/heritage/artificial-scion-android.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000015"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000016",
+        "args": {
+          "id": "00000000-0000-4000-8000-000000000017",
+          "name": "Nanite Surge",
+          "slug": "nanite-surge",
+          "sourceRow": "ancestry-feats",
+          "parentEngine": "00000000-0000-4000-8000-000000000010",
+          "builderSection": "ancestry"
+        },
+        "name": "tabula/feat/nanite-surge.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000018"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000019",
+        "args": {
+          "id": "00000000-0000-4000-8000-00000000001a",
+          "name": "Strength",
+          "slug": "strength",
+          "sourceRow": "ancestry-boosts",
+          "parentEngine": "00000000-0000-4000-8000-000000000010",
+          "builderSection": "ancestry",
+          "selectionGroup": "ancestry"
+        },
+        "name": "core/selection/attribute/boost.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000001b"
+      },
+      {
+        "id": "00000000-0000-4000-8000-00000000001c",
+        "args": {
+          "id": null,
+          "tableID": "background",
+          "builderSection": "background"
+        },
+        "name": "tabula/background/starfinder-trapsmith.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000001d"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000019",
+        "args": {
+          "id": "00000000-0000-4000-8000-00000000001e",
+          "name": "Dexterity",
+          "slug": "dexterity",
+          "sourceRow": "background-boosts",
+          "parentEngine": "00000000-0000-4000-8000-00000000001d",
+          "builderSection": "background",
+          "selectionGroup": "background"
+        },
+        "name": "core/selection/attribute/boost.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000001f"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000019",
+        "args": {
+          "id": "00000000-0000-4000-8000-000000000020",
+          "name": "Intelligence",
+          "slug": "intelligence",
+          "sourceRow": "background-boosts",
+          "parentEngine": "00000000-0000-4000-8000-00000000001d",
+          "builderSection": "background",
+          "selectionGroup": "background"
+        },
+        "name": "core/selection/attribute/boost.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000021"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000022",
+        "args": {
+          "id": null,
+          "tableID": "class",
+          "builderSection": "class"
+        },
+        "name": "tabula/class/operative.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000023"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000019",
+        "args": {
+          "id": "00000000-0000-4000-8000-000000000024",
+          "name": "Strength",
+          "slug": "strength",
+          "sourceRow": "attribute-boosts-level-1-rm",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_attribute-boosts-level-1-rm-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class",
+          "selectionGroup": "attribute-boosts-level-1-rm"
+        },
+        "name": "core/selection/attribute/boost.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000027"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000019",
+        "args": {
+          "id": "00000000-0000-4000-8000-000000000028",
+          "name": "Dexterity",
+          "slug": "dexterity",
+          "sourceRow": "attribute-boosts-level-1-rm",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_attribute-boosts-level-1-rm-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class",
+          "selectionGroup": "attribute-boosts-level-1-rm"
+        },
+        "name": "core/selection/attribute/boost.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000029"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000019",
+        "args": {
+          "id": "00000000-0000-4000-8000-00000000002a",
+          "name": "Intelligence",
+          "slug": "intelligence",
+          "sourceRow": "attribute-boosts-level-1-rm",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_attribute-boosts-level-1-rm-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class",
+          "selectionGroup": "attribute-boosts-level-1-rm"
+        },
+        "name": "core/selection/attribute/boost.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000002b"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000019",
+        "args": {
+          "id": "00000000-0000-4000-8000-00000000002c",
+          "name": "Wisdom",
+          "slug": "wisdom",
+          "sourceRow": "attribute-boosts-level-1-rm",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_attribute-boosts-level-1-rm-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class",
+          "selectionGroup": "attribute-boosts-level-1-rm"
+        },
+        "name": "core/selection/attribute/boost.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000002d"
+      },
+      {
+        "id": "00000000-0000-4000-8000-00000000002e",
+        "args": {
+          "id": "00000000-0000-4000-8000-00000000002f",
+          "name": "Sniper",
+          "slug": "sniper",
+          "sourceRow": "operatives-specialization",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_operatives-specialization-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class"
+        },
+        "name": "tabula/class-feature/sniper.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000030"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000031",
+        "args": {
+          "id": "00000000-0000-4000-8000-000000000032",
+          "name": "Experienced Smuggler",
+          "slug": "experienced-smuggler-rm",
+          "sourceRow": "00000000-0000-4000-8000-000000000030_select-feat-stealth-skill-feat-sniper-00000000-0000-4000-8000-000000000033",
+          "parentEngine": "00000000-0000-4000-8000-000000000030",
+          "builderSection": "class"
+        },
+        "name": "tabula/feat/experienced-smuggler-rm.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000034"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000035",
+        "args": {
+          "id": null,
+          "name": "Athletics",
+          "slug": "athletics",
+          "sourceRow": "skill-training-operative",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_skill-training-operative-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class"
+        },
+        "name": "core/selection/skill/increase/index.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000036"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000035",
+        "args": {
+          "id": null,
+          "name": "Crafting",
+          "slug": "crafting",
+          "sourceRow": "skill-training-operative",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_skill-training-operative-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class"
+        },
+        "name": "core/selection/skill/increase/index.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000037"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000035",
+        "args": {
+          "id": null,
+          "name": "Piloting",
+          "slug": "piloting",
+          "sourceRow": "skill-training-operative",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_skill-training-operative-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class"
+        },
+        "name": "core/selection/skill/increase/index.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000038"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000035",
+        "args": {
+          "id": null,
+          "name": "Society",
+          "slug": "society",
+          "sourceRow": "skill-training-operative",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_skill-training-operative-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class"
+        },
+        "name": "core/selection/skill/increase/index.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000039"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000035",
+        "args": {
+          "id": null,
+          "name": "Acrobatics",
+          "slug": "acrobatics",
+          "sourceRow": "skill-training-operative",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_skill-training-operative-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class"
+        },
+        "name": "core/selection/skill/increase/index.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000003a"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000035",
+        "args": {
+          "id": null,
+          "name": "Occultism",
+          "slug": "occultism",
+          "sourceRow": "skill-training-operative",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_skill-training-operative-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class"
+        },
+        "name": "core/selection/skill/increase/index.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000003b"
+      },
+      {
+        "id": "custom_00000000-0000-4000-8000-000000000010_basic-environmental-protection-00000000-0000-4000-8000-000000000011-is-equipped",
+        "args": {
+          "id": null,
+          "parentEngine": "00000000-0000-4000-8000-000000000010_basic-environmental-protection-00000000-0000-4000-8000-000000000011"
+        },
+        "name": "00000000-0000-4000-8000-000000000010_basic-environmental-protection-00000000-0000-4000-8000-000000000011-is-equipped",
+        "type": "CustomDemiplaneEngine",
+        "value": 1,
+        "saveType": "CharacterSheet",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000003c"
+      },
+      {
+        "id": "00000000-0000-4000-8000-00000000003d",
+        "args": {
+          "id": null,
+          "slug": "climbing-kit-commercial"
+        },
+        "name": "tabula/item/climbing-kit-commercial.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000003e"
+      },
+      {
+        "id": "00000000-0000-4000-8000-00000000003f",
+        "args": {
+          "id": null,
+          "slug": "projectile-ammo"
+        },
+        "name": "tabula/item/projectile-ammo.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000040"
+      },
+      {
+        "id": "00000000-0000-4000-8000-00000000003f",
+        "args": {
+          "id": null,
+          "slug": "projectile-ammo"
+        },
+        "name": "tabula/item/projectile-ammo.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000041"
+      },
+      {
+        "id": "00000000-0000-4000-8000-00000000003f",
+        "args": {
+          "id": null,
+          "slug": "projectile-ammo"
+        },
+        "name": "tabula/item/projectile-ammo.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000042"
+      },
+      {
+        "id": "00000000-0000-4000-8000-00000000003f",
+        "args": {
+          "id": null,
+          "slug": "projectile-ammo"
+        },
+        "name": "tabula/item/projectile-ammo.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000043"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000044",
+        "args": {
+          "id": "00000000-0000-4000-8000-000000000045",
+          "name": "",
+          "slug": "rotating-pistol",
+          "sourceRow": "manual-sheet-drawer"
+        },
+        "name": "tabula/item/rotating-pistol.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000046"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000047",
+        "args": {
+          "id": "00000000-0000-4000-8000-000000000048",
+          "name": "",
+          "slug": "arc-pistol",
+          "sourceRow": "manual-sheet-drawer"
+        },
+        "name": "tabula/item/arc-pistol.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000049"
+      },
+      {
+        "id": "custom_character_level",
+        "args": {
+          "id": null
+        },
+        "name": "character_level",
+        "type": "CustomDemiplaneEngine",
+        "value": 4,
+        "saveType": "CharacterSheet",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000004a"
+      },
+      {
+        "id": "00000000-0000-4000-8000-00000000004b",
+        "args": {
+          "id": "00000000-0000-4000-8000-00000000004c",
+          "name": "Peek",
+          "slug": "peek",
+          "sourceRow": "operative-feats-level-2",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_operative-feats-level-2-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class"
+        },
+        "name": "tabula/feat/peek.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000004d"
+      },
+      {
+        "id": "00000000-0000-4000-8000-00000000004e",
+        "args": {
+          "id": "00000000-0000-4000-8000-00000000004f",
+          "name": "Automatic Knowledge",
+          "slug": "automatic-knowledge-rm",
+          "sourceRow": "skill-feat-level-2-rm",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_skill-feat-level-2-rm-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class"
+        },
+        "name": "tabula/feat/automatic-knowledge-rm.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000050"
+      },
+      {
+        "id": "custom_character_currency_platinum",
+        "args": {
+          "id": null
+        },
+        "name": "character_currency_platinum",
+        "type": "CustomDemiplaneEngine",
+        "value": 0,
+        "saveType": "CharacterSheet",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000051"
+      },
+      {
+        "id": "custom_character_currency_gold",
+        "args": {
+          "id": null
+        },
+        "name": "character_currency_gold",
+        "type": "CustomDemiplaneEngine",
+        "value": 0,
+        "saveType": "CharacterSheet",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000052"
+      },
+      {
+        "id": "custom_character_currency_silver",
+        "args": {
+          "id": null
+        },
+        "name": "character_currency_silver",
+        "type": "CustomDemiplaneEngine",
+        "value": 0,
+        "saveType": "CharacterSheet",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000053"
+      },
+      {
+        "id": "custom_character_currency_copper",
+        "args": {
+          "id": null
+        },
+        "name": "character_currency_copper",
+        "type": "CustomDemiplaneEngine",
+        "value": 0,
+        "saveType": "CharacterSheet",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000054"
+      },
+      {
+        "id": "custom_character_currency_upb",
+        "args": {
+          "id": null
+        },
+        "name": "character_currency_upb",
+        "type": "CustomDemiplaneEngine",
+        "value": 0,
+        "saveType": "CharacterSheet",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000055"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000056",
+        "args": {
+          "id": "00000000-0000-4000-8000-000000000057",
+          "name": "Ancestral Paragon",
+          "slug": "ancestral-paragon-rm",
+          "sourceRow": "general-feat-level-3-rm",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_general-feat-level-3-rm-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class"
+        },
+        "name": "tabula/feat/ancestral-paragon-rm.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000058"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000059",
+        "args": {
+          "id": "00000000-0000-4000-8000-00000000005a",
+          "name": "Internal Compartment",
+          "slug": "internal-compartment",
+          "sourceRow": "00000000-0000-4000-8000-000000000058_select-feat-ancestral-paragon-rm-00000000-0000-4000-8000-000000000033",
+          "parentEngine": "00000000-0000-4000-8000-000000000058",
+          "builderSection": "class"
+        },
+        "name": "tabula/feat/internal-compartment.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000005b"
+      },
+      {
+        "id": "00000000-0000-4000-8000-00000000005c",
+        "args": {
+          "id": "00000000-0000-4000-8000-00000000005d",
+          "name": "Terrain Stalker",
+          "slug": "terrain-stalker-rm",
+          "sourceRow": "specialized-skill-set-level-3",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_specialized-skill-set-level-3-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class"
+        },
+        "name": "tabula/feat/terrain-stalker-rm.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000005e"
+      },
+      {
+        "id": "00000000-0000-4000-8000-00000000005f",
+        "args": {
+          "id": "00000000-0000-4000-8000-000000000060",
+          "name": "Rubble",
+          "slug": "terrain-stalker-rubble",
+          "choiceID": "terrain-stalker-type",
+          "sourceRow": "terrain-stalker-type-00000000-0000-4000-8000-00000000005e-generic-choice-row",
+          "parentEngine": "00000000-0000-4000-8000-00000000005e",
+          "builderSection": "class"
+        },
+        "name": "shared/selection/generic-choice/index.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000061"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000062",
+        "args": {
+          "id": "00000000-0000-4000-8000-000000000063",
+          "name": "",
+          "slug": "weapon-improvement-advanced",
+          "sourceRow": "manual-sheet-drawer",
+          "metaItemType": "item-grade",
+          "parentEngine": "00000000-0000-4000-8000-000000000007",
+          "parentItemID": "00000000-0000-4000-8000-000000000007",
+          "hideFromEquipment": true
+        },
+        "name": "tabula/item/weapon-improvement-advanced.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000064"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000035",
+        "args": {
+          "id": null,
+          "name": "Computers",
+          "slug": "computers",
+          "sourceRow": "skill-increase-level-3-rm",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_skill-increase-level-3-rm-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class"
+        },
+        "name": "core/selection/skill/increase/index.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000065"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000066",
+        "args": {
+          "id": "00000000-0000-4000-8000-000000000067",
+          "name": "",
+          "slug": "armor-improvement-tactical",
+          "sourceRow": "manual-sheet-drawer",
+          "metaItemType": "item-grade",
+          "parentEngine": "00000000-0000-4000-8000-00000000000b",
+          "parentItemID": "00000000-0000-4000-8000-00000000000b",
+          "hideFromEquipment": true
+        },
+        "name": "tabula/item/armor-improvement-tactical.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000068"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000062",
+        "args": {
+          "id": "00000000-0000-4000-8000-000000000069",
+          "name": "",
+          "slug": "weapon-improvement-advanced",
+          "sourceRow": "manual-sheet-drawer",
+          "metaItemType": "item-grade",
+          "parentEngine": "00000000-0000-4000-8000-000000000046",
+          "parentItemID": "00000000-0000-4000-8000-000000000046",
+          "hideFromEquipment": true
+        },
+        "name": "tabula/item/weapon-improvement-advanced.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000006a"
+      },
+      {
+        "id": "00000000-0000-4000-8000-00000000006b",
+        "args": {
+          "id": "00000000-0000-4000-8000-00000000006c",
+          "name": "",
+          "slug": "knife",
+          "sourceRow": "manual-sheet-drawer"
+        },
+        "name": "tabula/item/knife.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000006d"
+      },
+      {
+        "id": "custom_exp",
+        "args": {
+          "id": null
+        },
+        "name": "exp",
+        "type": "CustomDemiplaneEngine",
+        "value": 50,
+        "saveType": "CharacterSheet",
+        "storeType": "override",
+        "demiplaneEngineId": "00000000-0000-4000-8000-00000000006e"
+      },
+      {
+        "id": "00000000-0000-4000-8000-00000000006f",
+        "args": {
+          "id": "00000000-0000-4000-8000-000000000070",
+          "name": "Hampering Shot",
+          "slug": "hampering-shot",
+          "sourceRow": "operative-feats-level-4",
+          "parentEngine": "00000000-0000-4000-8000-000000000023_00000000-0000-4000-8000-000000000025_operative-feats-level-4-00000000-0000-4000-8000-000000000026",
+          "builderSection": "class"
+        },
+        "name": "tabula/feat/hampering-shot.eng",
+        "type": "DemiplaneEngine",
+        "saveType": "CharacterSheet",
+        "demiplaneEngineId": "00000000-0000-4000-8000-000000000071"
+      }
+    ]
+  },
+  "nexus_id": "100",
+  "generation": 1,
+  "selected_builder_slug": "default",
+  "selected_sheet_slug": "cosmic-hero",
+  "version": 1,
+  "enabled": true,
+  "is_npc": false,
+  "level": 4,
+  "class": null,
+  "edit_permission": 3,
+  "view_permission": 2,
+  "deleted_at": null,
+  "npc_id": null,
+  "name": "Test Operative",
+  "avatar_url": "https://demiplane-prod-app-avatar.s3.us-west-2.amazonaws.com/00000000-0000-4000-8000-000000000000.png",
+  "nexus": {
+    "slug": "starfinder2e"
+  },
+  "formated_data": {
+    "format": {
+      "name": "Test Operative",
+      "class": "Operative",
+      "level": 4,
+      "avatar": "https://demiplane-prod-app-avatar.s3.us-west-2.amazonaws.com/00000000-0000-4000-8000-000000000000.png"
+    }
+  }
+}

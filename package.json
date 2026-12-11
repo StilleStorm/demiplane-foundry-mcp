@@ -1,0 +1,53 @@
+{
+  "name": "demiplane-foundry-mcp",
+  "version": "0.1.0",
+  "description": "Unofficial MCP server that reads a Starfinder 2e character from a shared Demiplane sheet link and writes a build plan for foundry-vtt-mcp's sf2e-build-character tool.",
+  "license": "MIT",
+  "author": "Piotr B. <hello@stillestormstudio.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/StilleStorm/demiplane-foundry-mcp.git"
+  },
+  "type": "module",
+  "bin": {
+    "demiplane-foundry-mcp": "dist/src/index.js"
+  },
+  "files": [
+    "dist/src",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && node scripts/copy-vendor-licence.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "vendor:check": "tsx scripts/check-bridge-sync.ts",
+    "index:generate": "tsx scripts/generate-index.ts",
+    "start": "node dist/src/index.js",
+    "golden:update": "tsx scripts/update-golden.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "snappyjs": "^0.7.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^9.1.2",
+    "eslint-plugin-prettier": "^5.5.7",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}

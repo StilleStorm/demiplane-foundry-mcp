@@ -1,0 +1,7 @@
+{
+  "id": "sf2e",
+  "version": "1.7.2",
+  "manifest": "https://raw.githubusercontent.com/foundryvtt/pf2e/v14-dev/system.sf2e.json",
+  "download": "https://github.com/foundryvtt/pf2e/releases/download/sf2e-1.7.2/system.zip",
+  "sha256": "9c6475b93a1dd0c38ddbcba5eb4f93746129dd6588aebe2822fa33df28c467e7"
+}
